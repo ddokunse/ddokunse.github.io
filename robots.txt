@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 Sitemap: https://ddokunse.github.io/sitemap.xml
 Sitemap: https://ddokunse.github.io/calc/sitemap.xml
+Sitemap: https://ddokunse.github.io/pages.txt
